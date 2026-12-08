@@ -1,0 +1,159 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #090713;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  padding: 18px;
+}
+
+header {
+  text-align: center;
+  padding: 35px 10px;
+}
+
+header h1 {
+  font-size: 38px;
+  color: #a879ff;
+  letter-spacing: 4px;
+  font-weight: 900;
+}
+
+header h1 span {
+  color: white;
+}
+
+header p {
+  color: #00cfff;
+  letter-spacing: 5px;
+  margin: 10px;
+  font-weight: bold;
+}
+
+header small {
+  color: #777;
+  letter-spacing: 2px;
+}
+
+main {
+  max-width: 850px;
+  margin: auto;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.card, .panel {
+  background: #151122;
+  border: 1px solid #38265a;
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 18px;
+}
+
+.card small {
+  color: #aaa;
+  font-size: 10px;
+}
+
+.card h2 {
+  color: #b68cff;
+  margin-top: 12px;
+  font-size: 23px;
+}
+
+.panel h2 {
+  color: #b68cff;
+  margin-bottom: 18px;
+}
+
+.panel h3 {
+  color: #00cfff;
+  margin: 22px 0 12px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  background: #0b0913;
+  border: 1px solid #47356d;
+  border-radius: 8px;
+  color: white;
+  margin-bottom: 12px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #a879ff;
+}
+
+button {
+  background: linear-gradient(90deg, #792cff, #176dff);
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  padding: 13px 18px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 5px 0;
+}
+
+button:hover {
+  opacity: .85;
+}
+
+.player {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: #201a30;
+  padding: 14px;
+  margin: 9px 0;
+  border-radius: 9px;
+  border: 1px solid #38265a;
+}
+
+.player strong {
+  color: #c7a5ff;
+}
+
+.hidden {
+  display: none;
+}
+
+#loginMessage {
+  margin-top: 12px;
+  color: #00cfff;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 10px;
+  color: #777;
+  font-size: 12px;
+}
+
+@media(max-width: 500px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  header h1 {
+    font-size: 30px;
+  }
+
+  .card {
+    padding: 14px;
+  }
+}
