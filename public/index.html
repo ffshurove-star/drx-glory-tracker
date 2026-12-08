@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090713">
+<title>DRX Guild Glory Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>DRX <span>GUILD</span></h1>
+  <p>GLORY TRACKER</p>
+  <small>OFFICIAL GUILD MANAGEMENT</small>
+</header>
+
+<main>
+
+<section class="stats">
+  <div class="card">
+    <small>TOTAL PLAYERS</small>
+    <h2 id="totalPlayers">0</h2>
+  </div>
+  <div class="card">
+    <small>TOTAL GLORY</small>
+    <h2 id="totalGlory">0</h2>
+  </div>
+  <div class="card">
+    <small>WEEKLY TARGET</small>
+    <h2>4000</h2>
+  </div>
+</section>
+
+<section class="panel">
+  <h2>🏆 GUILD LEADERBOARD</h2>
+  <input id="search" placeholder="Search player or UID">
+  <div id="leaderboard">Loading...</div>
+</section>
+
+<section class="panel" id="loginPanel">
+  <h2>🔐 ADMIN LOGIN</h2>
+  <input id="username" placeholder="Username">
+  <input id="password" type="password" placeholder="Password">
+  <button id="loginBtn">LOGIN</button>
+  <p id="loginMessage"></p>
+</section>
+
+<section class="panel hidden" id="adminPanel">
+  <h2>ADMIN DASHBOARD</h2>
+  <button id="logoutBtn">LOGOUT</button>
+
+  <h3>ADD PLAYER</h3>
+  <input id="uid" placeholder="Free Fire UID">
+  <input id="name" placeholder="Player Name">
+  <button id="addBtn">ADD PLAYER</button>
+
+  <h3>UPDATE GLORY</h3>
+  <div id="adminPlayers"></div>
+
+  <h3>GLORY HISTORY</h3>
+  <div id="history"></div>
+</section>
+
+</main>
+
+<footer>
+  DRX ORGANISATION © 2026
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
